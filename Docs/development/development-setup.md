@@ -3,8 +3,7 @@
 
 ## Prerequisites
 
-- Windows with WSL2
-- Ubuntu
+- linux
 - Node.js 24 LTS
 - npm
 - Git
